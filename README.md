@@ -31,6 +31,5 @@ Safeguarding tooling with **Predator Hunters UK**. Kids kept safe is not brandin
 - Site: [jordan-upton.pages.dev](https://jordan-upton.pages.dev)
 - X: [@JordanHall_dev](https://x.com/JordanHall_dev)
 - Medium: [@lostdeveloper](https://lostdeveloper.medium.com/)
-- Email: Jordan@libertyware.co.uk
 
 Available for contract work with teams who want the same returning-client seriousness.
